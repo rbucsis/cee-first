@@ -11,14 +11,21 @@ export default function Navbar() {
           <Link href="/students" className="hover:text-white transition-colors">
             Students
           </Link>
+          <div>|</div>
+          <Link href="/attendance" className="hover:text-white transition-colors">
+            Attendance
+          </Link>
+          <div>|</div>
           <Link href="/contacts" className="hover:text-white transition-colors">
             Contacts & Family
           </Link>
-          <Link href="/groups" className="hover:text-white transition-colors">
-            Groups
-          </Link>
+          <div>|</div>
           <Link href="/team" className="hover:text-white transition-colors">
             Team
+          </Link>
+          <div>|</div>
+          <Link href="/groups" className="hover:text-white transition-colors">
+            Groups
           </Link>
         </div>
       </div>
