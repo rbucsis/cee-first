@@ -1,9 +1,9 @@
-import Image from "next/image";
+import DailyAttendance from "@/components/home/DailyAttendance";
 
 export default function Home() {
   return (
-    <div className="h-[5000px]">
-      Home
-    </div>
+  <>
+    <DailyAttendance />
+  </>
   );
 }

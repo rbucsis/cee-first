@@ -73,7 +73,7 @@ export default function GroupsPage() {
             <tbody className="divide-y divide-slate-100">
               {groups.map((g) => (
                 <tr key={g.id} className="hover:bg-slate-50 hover:cursor-pointer" onClick={() => window.location.pathname = "/groups/"+g.id}>
-                  <td className="px-6 py-4 font-medium text-main">
+                  <td className="px-6 py-4 font-medium text-slate-900">
                     {g.name}
                   </td>
                 </tr>

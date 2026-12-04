@@ -22,10 +22,6 @@ export default function StudentDetailPage() {
           setLoading(true);
           const data = await apiFetch('/api/v1'+window.location.pathname);
           setStudent(data);
-          if (data.group_id) {
-            const group_data = await apiFetch('/api/v1/groups/'+data.group_id);
-            setGroups([group_data])
-          }
           setForm(structuredClone(data))
           setError(null);
         } catch (err) {

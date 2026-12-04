@@ -11,7 +11,7 @@ export default function Button({
   const variants = {
     primary: 'bg-primary hover:bg-primary-hover text-white focus:ring-primary',
     secondary: 'bg-muted hover:bg-main text-slate-800 focus:ring-primary',
-    outline: 'border border-ring-primary hover:bg-slate-50 text-main focus:ring-primary',
+    outline: 'border border-ring-primary hover:bg-slate-50 text-slate-600 focus:ring-primary',
     danger: 'bg-red-600 hover:bg-red-700 text-white focus:ring-red-500',
   };
 

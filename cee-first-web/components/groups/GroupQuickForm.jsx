@@ -27,7 +27,7 @@ export default function GroupQuickForm({
     return (
         <div className="fixed inset-0 bg-slate-900/50 flex items-center justify-center p-4 z-50">
             <div className="bg-white rounded-lg max-w-md w-full p-6 shadow-xl">
-            <h3 className="text-lg font-bold text-main mb-4">Create New Group</h3>
+            <h3 className="text-lg font-bold text-slate-900 mb-4">Create New Group</h3>
             <form onSubmit={handleCreateGroup} className="space-y-4">
                 <div>
                 <label className="block text-xs font-semibold text-slate-600 mb-1">Group Name *</label>
