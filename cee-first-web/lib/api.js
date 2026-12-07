@@ -1,11 +1,10 @@
 const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8000';
+let ACCESS_TOKEN = null
 
 export async function apiFetch(endpoint, options = {}) {
-  const token = typeof window !== 'undefined' ? localStorage.getItem('dev_token') : null;
-
   const headers = {
     ...options.headers,
-    ...(token ? { Authorization: `Bearer ${token}` } : {}),
+    ...(ACCESS_TOKEN ? { Authorization: `Bearer ${ACCESS_TOKEN}` } : {}),
   };
 
   if (!(options.body instanceof FormData) && !headers['Content-Type']) {
@@ -30,7 +29,6 @@ export async function apiFetch(endpoint, options = {}) {
   }
 
   if (!response.ok) {
-    console.log(response)
     const message = data.detail || `Request failed with status ${response.status}`;
     throw new Error((typeof message !== 'string' ? JSON.stringify(message) : message));
   }

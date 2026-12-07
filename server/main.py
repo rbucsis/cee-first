@@ -5,7 +5,7 @@ import core.auth as security
 import core.config as config
 import core.database as db
 import core.storage as store
-from routers import auth, students, contacts, student_contacts, health, groups, team, files
+from routers import auth, students, contacts, student_contacts, health, groups, team, files, attendance
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
@@ -49,3 +49,4 @@ app.include_router(health.router)
 app.include_router(groups.router)
 app.include_router(team.router)
 app.include_router(files.router)
+app.include_router(attendance.router)

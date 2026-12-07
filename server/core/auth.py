@@ -30,8 +30,8 @@ async def get_current_user(
     #TEMPORARY BYPASS
     return {
         "id": "1f1a0875-63ea-4505-9801-d49cd0a63372",
-        "center_id": "",
-        "org_id": "",
+        "center_id": "7ec95e0a-dde2-4d5c-8d84-0b8814ec18f9",
+        "org_id": "5e59dded-a1ce-44c3-bb54-6184154a4ddf",
         "email": "rbucsis@bucsisdigital.ca",
         "role": "ADMIN"
     }
